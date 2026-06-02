@@ -1,0 +1,7 @@
+1. What is Linux
+Linux is an open-source operating system kernel used in many distributions (like Ubuntu and Debian) and commonly used for servers and development.
+
+2. Three commands learned
+pwd  - shows the current working directory
+ls   - lists files and folders in the current directory
+grep - searches for text patterns inside files
