@@ -1,0 +1,9 @@
+cat << 'EOF' > notes/learning.md
+# My Top 5 Learnings
+
+1. How to use built-in Windows alternatives like findstr and Select-String.
+2. Setting up and using a Bash terminal environment inside VS Code on Windows.
+3. Tracking code modifications, inspecting differences, and staging files using Git.
+4. Isolating new feature development cleanly by creating separate Git branches.
+5. Merging feature branches back into the main branch and publishing them to GitHub.
+EOF
