@@ -1,9 +1,23 @@
-cat << 'EOF' > notes/learning.md
-# My Top 5 Learnings
+# Task 1-4 (examples of commands used)
+mkdir internship-assignment
+cd internship-assignment
+pwd
+ls
 
-1. How to use built-in Windows alternatives like findstr and Select-String.
-2. Setting up and using a Bash terminal environment inside VS Code on Windows.
-3. Tracking code modifications, inspecting differences, and staging files using Git.
-4. Isolating new feature development cleanly by creating separate Git branches.
-5. Merging feature branches back into the main branch and publishing them to GitHub.
-EOF
+mkdir docs scripts logs images notes
+touch docs/git.txt docs/linux.txt notes/commands.txt scripts/start.sh logs/app.log
+
+# Task 5 — Linux Search
+find . -type f ! -name 'notes_search_results.txt' -exec grep -In "Git" {} + > notes_search_results.txt
+
+# Search output
+./docs/git.txt:1:1. What is Git
+./docs/git.txt:2:Git is a version control system that tracks changes in files over time, letting you review history, revert mistakes, and collaborate.
+./docs/git.txt:4:2. Why Git is useful
+./docs/git.txt:5:Git helps you manage revisions safely using commits, branches, and merges. It keeps a clear record of what changed and when.
+./docs/git.txt:7:3. Difference between Git and GitHub
+./docs/git.txt:8:Git is the version control tool (runs locally) to manage repositories and history.
+./docs/git.txt:9:GitHub is a hosting platform for Git repositories that adds features like pull requests, issues, and collaboration tools.
+./notes/commands.txt:6:3. Tracking code modifications, inspecting differences, and staging files using Git.
+./notes/commands.txt:7:4. Isolating new feature development cleanly by creating separate Git branches.
+./notes/commands.txt:8:5. Merging feature branches back into the main branch and publishing them to GitHub.
